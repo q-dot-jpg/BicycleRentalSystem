@@ -1,4 +1,11 @@
 
+
+(Created for coursework submission)
+
+
+
+
+
 Creator: F434178
 
 Welcome to my bicycle rental management system!
@@ -15,12 +22,10 @@ module I could not spend as much time on as the rest. My algorithm is
 not the best. I tried to make a plot but it didn't work. Please input 
 a high budget when testing.
 
-
-I think the reason I have a lot of lines in my files is because I have lots 
-of small functions, meaning I had to write lots of docstrings I chose to write 
+I have many lines in my files because I have lots of small functions, 
+meaning I had to write lots of docstrings. I chose to write 
 many small functions rather than larger ones for someone else/ me in the future 
-be able to follow 
-it better.
+be able to follow it better.
 
 I put all of my text files seperately in a folder called 'Data'.
 
@@ -45,7 +50,6 @@ processing issues. I would also have to remove the 'NOT NULL' initialisation
 of these columns in the table which are important to keep them filled out in 
 the future.
 
-
 I chose to make a new table apart from what was prescribed for normalisation
 purposes - called 'Damage_History'. This has its own ID which auto increments,
 but also has a 'Transaction_ID' column which references a column of the same 
@@ -53,4 +57,5 @@ name in 'Rental_History'. This is because if i stored these details straight
 in the rental history table there would be many null values for bikes which 
 were not damaged. It would also help for future analysis and be easier to
 query.
+
 
